@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">StudioPrompt</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_play_pause">Play or pause teleprompter</string>
+    <string name="cd_stop">Stop session</string>
+    <string name="cd_mirror">Mirror text</string>
+    <string name="cd_camera">Toggle front camera</string>
+    <string name="cd_microphone">Toggle microphone</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_import_script">Import script file</string>
+    <string name="cd_new_script">Create new script</string>
+</resources>

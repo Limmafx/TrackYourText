@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Studio Prompter Frame -->
+    <path
+        android:fillColor="#EDEDEF"
+        android:pathData="M30,28 L78,28 C81.3,28 84,30.7 84,34 L84,68 C84,71.3 81.3,74 78,74 L30,74 C26.7,74 24,71.3 24,68 L24,34 C24,30.7 26.7,28 30,28 Z M30,34 L30,68 L78,68 L78,34 Z" />
+    <!-- Active Reading Guide Spectrum Blue Bar -->
+    <path
+        android:fillColor="#3D8BFF"
+        android:pathData="M35,45 L73,45 L73,50 L35,50 Z" />
+    <!-- Neutral Text Lines -->
+    <path
+        android:fillColor="#9C9CA6"
+        android:pathData="M35,38 L64,38 L64,42 L35,42 Z" />
+    <path
+        android:fillColor="#D4D4D8"
+        android:pathData="M35,54 L69,54 L69,58 L35,58 Z" />
+    <path
+        android:fillColor="#6C6C75"
+        android:pathData="M35,61 L56,61 L56,65 L35,65 Z" />
+    <!-- Stand & DaVinci Crimson Cue Arrow -->
+    <path
+        android:fillColor="#3D8BFF"
+        android:pathData="M46,77 L62,77 L65,82 L43,82 Z" />
+    <path
+        android:fillColor="#E5484D"
+        android:pathData="M27,44 L33,47.5 L27,51 Z" />
+</vector>

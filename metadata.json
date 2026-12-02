@@ -1,0 +1,6 @@
+{
+  "name": "StudioPrompt",
+  "description": "Offline studio teleprompter and speech delivery trainer with front-camera recording, voice tracking, and local acoustic analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
